@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Завдання 2: Всі елементи форм</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h2 align="center">Демонстрація всіх елементів форми</h2>
+
+    <form action="success.html" method="GET">
+        <p><b>1. Текстове поле (Text):</b><br>
+        Введіть логін: <input type="text" name="login" size="20" maxlength="15"></p>
+
+        <p><b>2. Пароль (Password):</b><br>
+        Введіть пароль: <input type="password" name="pass" size="20"></p>
+
+        <p><b>3. Текстова область (Textarea):</b><br>
+        <textarea name="comment" rows="4" cols="40">Текст за замовчуванням</textarea></p>
+
+        <p><b>4. Список (Select):</b><br>
+        Оберіть місто:
+        <select name="city" size="1">
+            <option value="kyiv">Київ</option>
+            <option value="lviv">Львів</option>
+            <option value="poltava" selected>Полтава</option>
+        </select></p>
+
+        <p><b>5. Прапорці (Checkbox):</b><br>
+        <input type="checkbox" name="subscribe" value="news" checked> Підписатися на новини<br>
+        <input type="checkbox" name="agree" value="rules"> Погоджуюсь з правилами</p>
+
+        <p><b>6. Радіокнопки (Radio):</b><br>
+        Колір теми:<br>
+        <input type="radio" name="theme" value="light" checked> Світла<br>
+        <input type="radio" name="theme" value="dark"> Темна</p>
+
+        <p><b>7. Завантаження файлу (File):</b><br>
+        <input type="file" name="userfile"></p>
+
+        <p><b>8. Кнопки:</b><br>
+        <input type="button" value="Показати дату (JS)" onclick="alert(new Date());"><br><br>
+        
+        <input type="submit" name="submit_btn" value="ВІДПРАВИТИ (Submit)">
+        <input type="reset" name="reset_btn" value="СКАСУВАТИ (Reset)">
+        </p>
+    </form>
+</body>
+</html>

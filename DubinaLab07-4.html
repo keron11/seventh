@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Завдання 4: Замовлення товару</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h2 align="center">Форма оформлення замовлення</h2>
+
+    <form action="success.html" method="POST">
+        
+        <fieldset style="width: 500px; margin: auto;">
+            <legend><b>Дані покупця</b></legend>
+            
+            <p>Номер банківського рахунку:<br>
+            <input type="text" name="bank_account" size="30" maxlength="20"></p>
+
+            <p>Особистий номер користувача (ID):<br>
+            <input type="password" name="user_id" size="10" maxlength="10"></p>
+        </fieldset>
+
+        <br>
+
+        <fieldset style="width: 500px; margin: auto;">
+            <legend><b>Вибір товарів</b></legend>
+            <p>Оберіть товари (утримуйте Ctrl для вибору декількох):</p>
+            <select name="goods[]" size="5" multiple>
+                <option value="monitor">Монітор 24"</option>
+                <option value="keyboard">Клавіатура механічна</option>
+                <option value="mouse">Миша бездротова</option>
+                <option value="headphones">Навушники з мікрофоном</option>
+                <option value="webcam">Веб-камера HD</option>
+                <option value="flash">USB Накопичувач 64Gb</option>
+            </select>
+        </fieldset>
+
+        <br>
+
+        <fieldset style="width: 500px; margin: auto;">
+            <legend><b>Оплата та інформація</b></legend>
+            
+            <p><b>Спосіб оплати:</b><br>
+            <input type="radio" name="payment" value="cash"> Готівковий<br>
+            <input type="radio" name="payment" value="card" checked> Безготівковий розрахунок
+            </p>
+
+            <p><b>Додаткова інформація у відповіді:</b><br>
+            <input type="checkbox" name="info_balance" value="yes"> Дані про залишки на рахунку<br>
+            <input type="checkbox" name="info_history" value="yes"> Список останніх виплат
+            </p>
+
+            <p><b>Коментарі до замовлення:</b><br>
+            <textarea name="comments" rows="4" cols="50"></textarea>
+            </p>
+        </fieldset>
+
+        <p align="center">
+            <input type="submit" value="ОФОРМИТИ ЗАМОВЛЕННЯ">
+            <input type="reset" value="Очистити форму">
+        </p>
+
+    </form>
+</body>
+</html>

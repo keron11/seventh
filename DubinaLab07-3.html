@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Завдання 3: Анкета</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h2 align="center">Анкета учасника конференції</h2>
+
+    <form action="success.html" method="POST">
+        <table border="0" width="600" align="center" cellpadding="5">
+            <tr>
+                <td align="right"><b>Прізвище:</b></td>
+                <td><input type="text" name="surname" size="30"></td>
+            </tr>
+            <tr>
+                <td align="right"><b>Ім'я:</b></td>
+                <td><input type="text" name="firstname" size="30"></td>
+            </tr>
+            <tr>
+                <td align="right"><b>E-mail:</b></td>
+                <td><input type="text" name="email" size="30"></td>
+            </tr>
+            <tr>
+                <td align="right" valign="top"><b>Освіта:</b></td>
+                <td>
+                    <input type="radio" name="edu" value="middle"> Середня<br>
+                    <input type="radio" name="edu" value="high_incomplete"> Незакінчена вища<br>
+                    <input type="radio" name="edu" value="high" checked> Вища
+                </td>
+            </tr>
+            <tr>
+                <td align="right" valign="top"><b>Секція конференції:</b></td>
+                <td>
+                    <select name="section">
+                        <option value="it">Інформаційні технології</option>
+                        <option value="math">Прикладна математика</option>
+                        <option value="physics">Фізика</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td align="right" valign="top"><b>Тема доповіді:</b></td>
+                <td><textarea name="topic" rows="3" cols="30"></textarea></td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <hr>
+                    <input type="submit" value="Зареєструватися">
+                    <input type="reset" value="Очистити">
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>
